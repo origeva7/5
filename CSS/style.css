@@ -6,6 +6,7 @@ body {
     background-color: #141414;
     color: #e5e5e5;
     line-height: 1.6;
+    margin: 0;
 }
 h1 {
     color: #f5c518;
@@ -16,7 +17,7 @@ header {
     background-image: url("../images/cinema-banner.svg");
     background-position: center;
     background-size: cover;
-    padding: 12px;
+    padding: 12px 24px;
     border-bottom: 2px solid #f5c518;
 }
 
@@ -62,6 +63,8 @@ footer {
     color: #9a9a9a;
     text-align: center;
     font-size: 14px;
+    padding: 16px;
+    margin-top: 40px;
 }
     .movie {
     background-color: #202020;
@@ -77,3 +80,77 @@ footer {
     box-shadow: 0 8px 20px rgba(245, 197, 24, 0.22);
     
 }
+main {
+    max-width: 900px;
+    margin: 0 ;
+    padding: 0 24px;
+
+}
+.contact-form {
+    max-width: 560px;
+    background-color: #202020;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 24px 0;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    background-color: #141414;
+    color: #e5e5e5;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #f5c518;
+    outline: none;
+}
+.contact-form .question {
+ margin-top: 16px;
+ margin-bottom: 4px;
+ font-weight: bold;
+
+}
+
+.contact-form .choice {
+    font-weight: normal;
+    margin-top: 6px;
+}
+
+.contact-form .choice input {
+    width: auto;
+    margin-left: 8px;
+    accent-color: #f5c518;
+}
+.contact-form button {
+    margin-top: 24px;
+    padding: 12px 32px;
+    background-color: #f5c518;
+    color: #141414;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-form button:hover {
+    background-color: #ffd84d;
+}
+
+
